@@ -10,6 +10,6 @@
 - The rider's full body weight and equipment weight are added to the mount's carried weight.
 - All effects, including damage, are applied independently to the rider and the mount. Both can be individually targeted by enemies.
 - The rider and the mount are two separate entities.
-Permissions:
+
 
 No permission is required. You are free to use, upload, redistribute, and modify this content without attribution.
