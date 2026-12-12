@@ -1,0 +1,7 @@
+{
+  "id": "jabani.nitoryu-patch",
+  "apiVersion": 2,
+  "gameVersion": ">=0.27.0",
+  "assemblies": ["NitoryuPatch.dll"],
+  "entry": "NitoryuPatch.PatchMod"
+}
