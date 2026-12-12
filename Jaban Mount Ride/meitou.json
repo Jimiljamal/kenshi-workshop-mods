@@ -1,0 +1,7 @@
+{
+  "id": "jabani.mount-ride",
+  "apiVersion": 5,
+  "gameVersion": ">=0.27.0",
+  "assemblies": ["JabanMountRide.PassengerLoad.dll", "JabanMountRideGroup.dll"],
+  "entry": "JabanMountRideGroup.GroupMount"
+}
