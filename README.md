@@ -2,6 +2,8 @@
 
 Three mods for Meitou. Each folder contains a ready-to-install mod and its own documentation.
 
+No permission is required. You are free to use, upload, redistribute, and modify this content without attribution.
+
 | Mod | What it does |
 | --- | --- |
 | [Jaban Mount Ride](./Jaban%20Mount%20Ride) | Ride And Fight mounted animals. |
