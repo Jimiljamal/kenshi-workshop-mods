@@ -1,0 +1,7 @@
+{
+  "id": "jabani.weaponswitch",
+  "apiVersion": 2,
+  "gameVersion": ">=0.27.0",
+  "assemblies": ["JabanWeaponswitch.dll"],
+  "entry": "Jaban.JabanMod"
+}
